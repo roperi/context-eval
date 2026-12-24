@@ -1,0 +1,18 @@
+{
+  "cache_read": null,
+  "cache_write": null,
+  "convention": null,
+  "coverage": "unavailable",
+  "gap": "The controller discarded the OpenCode native database after the native credential scan matched, before the A1 retention repair. No native transcript or usage survives for this attempt.",
+  "input_total": null,
+  "model": null,
+  "native_cost_claim": null,
+  "native_input": null,
+  "native_output": null,
+  "output_total": null,
+  "provider": null,
+  "reasoning": null,
+  "source": "not supplied",
+  "status": "unavailable",
+  "turns": []
+}

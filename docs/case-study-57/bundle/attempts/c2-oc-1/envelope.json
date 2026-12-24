@@ -1,0 +1,41 @@
+{
+  "harness": "opencode",
+  "model": "gpt-6-luna",
+  "provider": "opencode-go",
+  "record": {
+    "egress": {
+      "effective": "open",
+      "enforced_by": "none",
+      "reason": "domainAllowList is not sent; the provider accepts it only on Tier 3",
+      "requested_hosts": [
+        "<host>"
+      ]
+    },
+    "errors": [],
+    "functional_verdict": "success",
+    "network_isolation": {
+      "enforced_by": "bwrap --unshare-net",
+      "error": "OSError: [Errno 101] Network is unreachable",
+      "result": "blocked",
+      "source": "in-namespace-probe",
+      "target": "<ip>:443"
+    },
+    "provenance": {
+      "harness": "opencode"
+    },
+    "qualified": true,
+    "secondary": null,
+    "timing": {
+      "lifetime_seconds": 148.86609885100188,
+      "measurement": "admission-through-cleanup",
+      "verification_seconds": 2.27304564199585
+    },
+    "turns": [
+      {
+        "elapsed_seconds": 21.578736513001786,
+        "ordinal": 1
+      }
+    ]
+  },
+  "schema": "ce29-redacted-envelope/v1"
+}

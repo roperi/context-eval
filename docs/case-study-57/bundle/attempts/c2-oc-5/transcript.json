@@ -1,0 +1,7 @@
+[
+  {
+    "ordinal": 0,
+    "role": "system",
+    "text": "No native transcript was retained: The controller discarded the OpenCode native database after the native credential scan matched, before the A1 retention repair. No native transcript or usage survives for this attempt."
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "harness": "codex",
+  "model": "gpt-6-luna",
+  "provider": "openai-native",
+  "record": {
+    "egress": {
+      "effective": "open",
+      "enforced_by": "none",
+      "reason": "domainAllowList is not sent; the provider accepts it only on Tier 3",
+      "requested_hosts": [
+        "<host>"
+      ]
+    },
+    "errors": [],
+    "functional_verdict": "success",
+    "network_isolation": {
+      "enforced_by": "bwrap --unshare-net",
+      "error": "OSError: [Errno 101] Network is unreachable",
+      "result": "blocked",
+      "source": "in-namespace-probe",
+      "target": "<ip>:443"
+    },
+    "provenance": {
+      "harness": "codex"
+    },
+    "qualified": true,
+    "secondary": null,
+    "timing": {
+      "lifetime_seconds": 235.0362220869938,
+      "measurement": "admission-through-cleanup",
+      "verification_seconds": 2.0347998430006555
+    },
+    "turns": [
+      {
+        "elapsed_seconds": 19.2869986730002,
+        "ordinal": 1
+      }
+    ]
+  },
+  "schema": "ce29-redacted-envelope/v1"
+}

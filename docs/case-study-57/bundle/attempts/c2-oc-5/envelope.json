@@ -1,0 +1,62 @@
+{
+  "harness": "opencode",
+  "model": "gpt-6-luna",
+  "provider": "opencode-go",
+  "record": {
+    "egress": {
+      "effective": "open",
+      "enforced_by": "none",
+      "reason": "domainAllowList is not sent; the provider accepts it only on Tier 3",
+      "requested_hosts": [
+        "<host>"
+      ]
+    },
+    "errors": [
+      {
+        "code": "native-unsafe",
+        "message": "native member matched a credential/pattern",
+        "phase": "execute"
+      },
+      {
+        "code": "native-evidence-incomplete",
+        "message": "scan-not-clean (unsafe-content)",
+        "phase": "execute"
+      },
+      {
+        "code": "native-evidence-incomplete",
+        "message": "scan-not-clean (fresh inspection)",
+        "phase": "execute"
+      },
+      {
+        "code": "retention-unacknowledged",
+        "message": "scan disposition unsafe is not clean",
+        "phase": "execute"
+      }
+    ],
+    "functional_verdict": "success",
+    "network_isolation": {
+      "enforced_by": "bwrap --unshare-net",
+      "error": "OSError: [Errno 101] Network is unreachable",
+      "result": "blocked",
+      "source": "in-namespace-probe",
+      "target": "<ip>:443"
+    },
+    "provenance": {
+      "harness": "opencode"
+    },
+    "qualified": false,
+    "secondary": null,
+    "timing": {
+      "lifetime_seconds": 126.3173805539991,
+      "measurement": "admission-through-cleanup",
+      "verification_seconds": 2.1362080789986067
+    },
+    "turns": [
+      {
+        "elapsed_seconds": 20.445462652998685,
+        "ordinal": 1
+      }
+    ]
+  },
+  "schema": "ce29-redacted-envelope/v1"
+}

@@ -1,0 +1,20 @@
+{
+  "native_absence": {
+    "artifact": "opencode.db",
+    "attempt": "c2-oc-5",
+    "primary_verdict": "success (sealed pass)",
+    "qualified": false,
+    "real_credential_assessment": "The rule is the real-credential detector; the controller treated the match as a real credential and excluded the artifact before retention. The discarded bytes cannot be re-scanned, so an independent live-vs-literal determination is not possible.",
+    "reason": "The controller discarded the OpenCode native database after the native credential scan matched, before the A1 retention repair. No native transcript or usage survives for this attempt.",
+    "scan_policy_sha256": "4cfb6b62f34af45ef9b213710c72da5b22da99b52c3929d19b3b83e4ce12bd91",
+    "scan_rule": "credential-shaped sk-\u2026 pattern (the only configured pattern; the known-secret rule is also present)",
+    "schema": "ce57-native-absence/v1",
+    "usage": "unavailable (native artifact discarded)"
+  },
+  "private_sha256": {
+    "envelope": "981f375a95611a33419d9dc036742eb9fbf14c856ea33e0cfe9b3f32d18408e4",
+    "native_absence": "ae90ca7650a94363995f110b170827d6cb646d3a58b9436c111b19250e936773",
+    "patch": "dffc7f78fbabe835e71eddabcf7f43edd9f61a3c482a7b6d5cb92c7a39c180d5",
+    "verifier": "544204a3ffcd35672ce1708058c69ff6ac54fe81567b2b7886c01cca995c3169"
+  }
+}

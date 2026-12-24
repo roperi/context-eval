@@ -1,0 +1,31 @@
+{
+  "cache_read": 55434,
+  "cache_write": 7539,
+  "convention": "opencode-step-exclusive",
+  "coverage": "complete-session",
+  "gap": null,
+  "input_total": 63006,
+  "model": "gpt-6-luna",
+  "native_cost_claim": 0.001919715,
+  "native_input": 33,
+  "native_output": 482,
+  "output_total": 690,
+  "provider": "opencode-go",
+  "reasoning": 208,
+  "source": "opencode.db:session_message",
+  "status": "available",
+  "turns": [
+    {
+      "cache_read": 55434,
+      "cache_write": 7539,
+      "coverage": "complete-session",
+      "input_total": 63006,
+      "native_input": 33,
+      "native_output": 482,
+      "ordinal": 1,
+      "output_total": 690,
+      "reasoning": 208,
+      "source": "opencode.db:session_message"
+    }
+  ]
+}

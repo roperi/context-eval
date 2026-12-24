@@ -1,0 +1,81 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "context_eval"
+version = "0.1.0"
+description = "Local-first setup-decision framework for coding-agent teams: normalized evidence, harness adapters, benchmark-pack boundary, deterministic verification, and reference-evaluation decision flow"
+requires-python = ">=3.11"
+dependencies = [
+    "opencode-ai>=0.1.0a1",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+contained = [
+    "jeepney>=0.9,<1",
+]
+# Open and run the step-by-step notebooks in notebooks/ (Jupyter, or VS Code with a kernel).
+notebooks = [
+    "ipykernel>=6",
+    "jupyterlab>=4,<5",
+]
+test = [
+    "jeepney>=0.9,<1",
+    "pytest>=7.2",
+    "ruff>=0.11",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["context_eval*"]
+
+[tool.setuptools.package-data]
+"context_eval.live" = ["pack_template/*"]
+
+[tool.pytest.ini_options]
+minversion = "7.2"
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = [
+    "-v",
+    "--tb=short",
+    "--strict-markers",
+    "-p", "no:cacheprovider",
+]
+
+[tool.pytest.ini_options.markers]
+contract = "Contract-level tests for normalized run envelope validation."
+integration = "Integration tests against black-box proof fixtures."
+unit = "Unit tests for core implementation components."
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+# A deliberate syntax-error specimen for the invalid-candidate path, not source.
+extend-exclude = ["tests/fixtures/daytona_delivery_29/sibling/answer.py"]
+force-exclude = true
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["INP001", "E701", "E702", "E731", "E741", "E402", "I001", "N8"]
+# Protected, hash-pinned seeds (verification/daytona-delivery/t301-protected-seed-21.json):
+# their bytes must not change, so the unused imports they carry stay and are ignored here.
+"tests/fixtures/daytona_reconciled_contract_29/observations.py" = ["F401"]
+"tests/fixtures/daytona_reconciled_contract_29/pack_extension.py" = ["E401"]
+"tests/fixtures/daytona_reconciled_contract_29/process_helper.py" = ["E401"]
+"tests/fixtures/daytona_reconciled_contract_29/support.py" = ["E401", "F401"]
+"tests/test_daytona_initial_workflow_29.py" = ["F401"]
+"tests/test_daytona_reconciled_contract_29.py" = ["E401", "F401", "F402", "F841"]
+"src/context_eval/fixtures/*" = ["INP001"]
+"src/context_eval/adapters/*" = ["INP001"]
+
+[project.scripts]
+context-eval-reference = "context_eval.reference_runner:main"
+context-eval-usage-report = "context_eval.usage_report:main"

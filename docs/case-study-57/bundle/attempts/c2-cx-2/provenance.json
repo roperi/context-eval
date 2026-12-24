@@ -1,0 +1,8 @@
+{
+  "private_sha256": {
+    "envelope": "a00b7e74e4418c03e8e12fac1eeb63c6bb345c184be7ba3571e2d1779fdcff25",
+    "native": "4733231a7a902d6946e918fc76ec3d0743fc9b0d06fb8fca8d74bbc2db607f8e",
+    "patch": "dffc7f78fbabe835e71eddabcf7f43edd9f61a3c482a7b6d5cb92c7a39c180d5",
+    "verifier": "a82b364655f71e6277fe492110ddfd59d880e34a3bd42e03b062f7aa52f3064e"
+  }
+}

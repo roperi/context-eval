@@ -1,0 +1,13 @@
+--- a/src/marshmallow/fields.py
++++ b/src/marshmallow/fields.py
+@@ -1947,8 +1947,8 @@
+             except ValueError as error:
+                 raise self.make_error("unknown", choices=self.choices_text) from error
+         try:
+-            return getattr(self.enum, val)
+-        except AttributeError as error:
++            return self.enum.__members__[val]
++        except KeyError as error:
+             raise self.make_error("unknown", choices=self.choices_text) from error
+ 
+ 

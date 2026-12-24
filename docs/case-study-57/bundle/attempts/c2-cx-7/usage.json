@@ -1,0 +1,31 @@
+{
+  "cache_read": 46899,
+  "cache_write": 13375,
+  "convention": "codex-token-count-inclusive",
+  "coverage": "complete-session",
+  "gap": null,
+  "input_total": 60289,
+  "model": "gpt-6-luna",
+  "native_cost_claim": null,
+  "native_input": 60289,
+  "native_output": 974,
+  "output_total": 974,
+  "provider": "openai-native",
+  "reasoning": 492,
+  "source": "rollout.jsonl:event_msg/token_count",
+  "status": "available",
+  "turns": [
+    {
+      "cache_read": 46899,
+      "cache_write": 13375,
+      "coverage": "complete-session",
+      "input_total": 60289,
+      "native_input": 60289,
+      "native_output": 974,
+      "ordinal": 1,
+      "output_total": 974,
+      "reasoning": 492,
+      "source": "rollout.jsonl:event_msg/token_count"
+    }
+  ]
+}

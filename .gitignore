@@ -1,0 +1,18 @@
+# Public repo ignore rules for context-eval.
+.DS_Store
+
+# Your keys (never committed)
+.env
+
+# Python leftovers
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Live notebook evidence and the frozen plan (local, never committed)
+runs/
+.ruff_cache/
+
+# Notebook checkpoint folders
+.ipynb_checkpoints/

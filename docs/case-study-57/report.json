@@ -1,0 +1,1186 @@
+{
+  "attempts": [
+    {
+      "agent_seconds": 19.287,
+      "behavior": {
+        "assistant_messages": 2,
+        "calls_by_inner_tool": {
+          "apply_patch": 1,
+          "exec_command": 5
+        },
+        "calls_by_tool": {
+          "exec": 6
+        },
+        "environment_context_messages": 1,
+        "harness": "codex",
+        "note": "Tool names are this harness's own. Counts are not comparable across harnesses.",
+        "status": "known",
+        "tool_calls": 6,
+        "tool_calls_with_output": 6,
+        "turns": 1,
+        "wrapper_tool": [
+          "exec"
+        ]
+      },
+      "correctness": {
+        "functional_verdict": "success",
+        "qualified": true,
+        "state": "pass"
+      },
+      "cost": {
+        "basis": {
+          "captured_at": "2026-10-30",
+          "file": "openai-2026-10-30.json",
+          "kind": "api-list-price",
+          "meaning": "Published OpenAI API list price. A native Codex run on the OpenAI key is billed at these rates; a subscription route never is.",
+          "source": "OpenAI API pricing, standard tier, short context (<=272K input tokens), prices per 1M tokens",
+          "source_url": "https://developers.openai.com/api/docs/pricing",
+          "version": "openai-api-pricing-2026-10-30"
+        },
+        "components": {
+          "cache_read": 72822,
+          "cache_write": 13655,
+          "input": 21,
+          "output": 991
+        },
+        "cost": 0.002932695,
+        "state": "known"
+      },
+      "egress": {
+        "effective": "open",
+        "enforced_by": "none",
+        "reason": "domainAllowList is not sent; the provider accepts it only on Tier 3",
+        "requested_hosts": [
+          "<host>"
+        ]
+      },
+      "errors": [],
+      "harness": "codex",
+      "id": "c2-cx-1",
+      "links": {
+        "patch": "bundle/attempts/c2-cx-1/candidate.patch",
+        "transcript": "bundle/attempts/c2-cx-1/transcript.json",
+        "transcript_md": "bundle/attempts/c2-cx-1/transcript.md",
+        "verifier": "bundle/attempts/c2-cx-1/verifier.json"
+      },
+      "model": "gpt-6-luna",
+      "profile": "codex \u00b7 gpt-6-luna \u00b7 openai-native",
+      "provider": "openai-native",
+      "qualified": true,
+      "usage": {
+        "cache_read": 72822,
+        "cache_write": 13655,
+        "convention": "codex-token-count-inclusive",
+        "coverage": "complete-session",
+        "gap": null,
+        "input_total": 86498,
+        "model": "gpt-6-luna",
+        "native_cost_claim": null,
+        "native_input": 86498,
+        "native_output": 991,
+        "output_total": 991,
+        "provider": "openai-native",
+        "reasoning": 421,
+        "source": "rollout.jsonl:event_msg/token_count",
+        "status": "available",
+        "turns": [
+          {
+            "cache_read": 72822,
+            "cache_write": 13655,
+            "coverage": "complete-session",
+            "input_total": 86498,
+            "native_input": 86498,
+            "native_output": 991,
+            "ordinal": 1,
+            "output_total": 991,
+            "reasoning": 421,
+            "source": "rollout.jsonl:event_msg/token_count"
+          }
+        ]
+      },
+      "verification_gap": null,
+      "verification_seconds": 2.035,
+      "wall_seconds": 235.0362220869938
+    },
+    {
+      "agent_seconds": 21.519,
+      "behavior": {
+        "assistant_messages": 2,
+        "calls_by_inner_tool": {
+          "apply_patch": 1,
+          "exec_command": 5
+        },
+        "calls_by_tool": {
+          "exec": 6
+        },
+        "environment_context_messages": 1,
+        "harness": "codex",
+        "note": "Tool names are this harness's own. Counts are not comparable across harnesses.",
+        "status": "known",
+        "tool_calls": 6,
+        "tool_calls_with_output": 6,
+        "turns": 1,
+        "wrapper_tool": [
+          "exec"
+        ]
+      },
+      "correctness": {
+        "functional_verdict": "success",
+        "qualified": true,
+        "state": "pass"
+      },
+      "cost": {
+        "basis": {
+          "captured_at": "2026-10-30",
+          "file": "openai-2026-10-30.json",
+          "kind": "api-list-price",
+          "meaning": "Published OpenAI API list price. A native Codex run on the OpenAI key is billed at these rates; a subscription route never is.",
+          "source": "OpenAI API pricing, standard tier, short context (<=272K input tokens), prices per 1M tokens",
+          "source_url": "https://developers.openai.com/api/docs/pricing",
+          "version": "openai-api-pricing-2026-10-30"
+        },
+        "components": {
+          "cache_read": 72752,
+          "cache_write": 13988,
+          "input": 21,
+          "output": 1257
+        },
+        "cost": 0.00310662,
+        "state": "known"
+      },
+      "egress": {
+        "effective": "open",
+        "enforced_by": "none",
+        "reason": "domainAllowList is not sent; the provider accepts it only on Tier 3",
+        "requested_hosts": [
+          "<host>"
+        ]
+      },
+      "errors": [],
+      "harness": "codex",
+      "id": "c2-cx-2",
+      "links": {
+        "patch": "bundle/attempts/c2-cx-2/candidate.patch",
+        "transcript": "bundle/attempts/c2-cx-2/transcript.json",
+        "transcript_md": "bundle/attempts/c2-cx-2/transcript.md",
+        "verifier": "bundle/attempts/c2-cx-2/verifier.json"
+      },
+      "model": "gpt-6-luna",
+      "profile": "codex \u00b7 gpt-6-luna \u00b7 openai-native",
+      "provider": "openai-native",
+      "qualified": true,
+      "usage": {
+        "cache_read": 72752,
+        "cache_write": 13988,
+        "convention": "codex-token-count-inclusive",
+        "coverage": "complete-session",
+        "gap": null,
+        "input_total": 86761,
+        "model": "gpt-6-luna",
+        "native_cost_claim": null,
+        "native_input": 86761,
+        "native_output": 1257,
+        "output_total": 1257,
+        "provider": "openai-native",
+        "reasoning": 651,
+        "source": "rollout.jsonl:event_msg/token_count",
+        "status": "available",
+        "turns": [
+          {
+            "cache_read": 72752,
+            "cache_write": 13988,
+            "coverage": "complete-session",
+            "input_total": 86761,
+            "native_input": 86761,
+            "native_output": 1257,
+            "ordinal": 1,
+            "output_total": 1257,
+            "reasoning": 651,
+            "source": "rollout.jsonl:event_msg/token_count"
+          }
+        ]
+      },
+      "verification_gap": null,
+      "verification_seconds": 2.022,
+      "wall_seconds": 241.72055277899926
+    },
+    {
+      "agent_seconds": 32.462,
+      "behavior": {
+        "assistant_messages": 3,
+        "calls_by_inner_tool": {
+          "apply_patch": 1,
+          "exec_command": 5
+        },
+        "calls_by_tool": {
+          "exec": 6
+        },
+        "environment_context_messages": 1,
+        "harness": "codex",
+        "note": "Tool names are this harness's own. Counts are not comparable across harnesses.",
+        "status": "known",
+        "tool_calls": 6,
+        "tool_calls_with_output": 6,
+        "turns": 1,
+        "wrapper_tool": [
+          "exec"
+        ]
+      },
+      "correctness": {
+        "functional_verdict": "success",
+        "qualified": true,
+        "state": "pass"
+      },
+      "cost": {
+        "basis": {
+          "captured_at": "2026-10-30",
+          "file": "openai-2026-10-30.json",
+          "kind": "api-list-price",
+          "meaning": "Published OpenAI API list price. A native Codex run on the OpenAI key is billed at these rates; a subscription route never is.",
+          "source": "OpenAI API pricing, standard tier, short context (<=272K input tokens), prices per 1M tokens",
+          "source_url": "https://developers.openai.com/api/docs/pricing",
+          "version": "openai-api-pricing-2026-10-30"
+        },
+        "components": {
+          "cache_read": 73451,
+          "cache_write": 14137,
+          "input": 21,
+          "output": 1112
+        },
+        "cost": 0.003059735,
+        "state": "known"
+      },
+      "egress": {
+        "effective": "open",
+        "enforced_by": "none",
+        "reason": "domainAllowList is not sent; the provider accepts it only on Tier 3",
+        "requested_hosts": [
+          "<host>"
+        ]
+      },
+      "errors": [],
+      "harness": "codex",
+      "id": "c2-cx-3",
+      "links": {
+        "patch": "bundle/attempts/c2-cx-3/candidate.patch",
+        "transcript": "bundle/attempts/c2-cx-3/transcript.json",
+        "transcript_md": "bundle/attempts/c2-cx-3/transcript.md",
+        "verifier": "bundle/attempts/c2-cx-3/verifier.json"
+      },
+      "model": "gpt-6-luna",
+      "profile": "codex \u00b7 gpt-6-luna \u00b7 openai-native",
+      "provider": "openai-native",
+      "qualified": true,
+      "usage": {
+        "cache_read": 73451,
+        "cache_write": 14137,
+        "convention": "codex-token-count-inclusive",
+        "coverage": "complete-session",
+        "gap": null,
+        "input_total": 87609,
+        "model": "gpt-6-luna",
+        "native_cost_claim": null,
+        "native_input": 87609,
+        "native_output": 1112,
+        "output_total": 1112,
+        "provider": "openai-native",
+        "reasoning": 439,
+        "source": "rollout.jsonl:event_msg/token_count",
+        "status": "available",
+        "turns": [
+          {
+            "cache_read": 73451,
+            "cache_write": 14137,
+            "coverage": "complete-session",
+            "input_total": 87609,
+            "native_input": 87609,
+            "native_output": 1112,
+            "ordinal": 1,
+            "output_total": 1112,
+            "reasoning": 439,
+            "source": "rollout.jsonl:event_msg/token_count"
+          }
+        ]
+      },
+      "verification_gap": null,
+      "verification_seconds": 2.256,
+      "wall_seconds": 249.11048100000335
+    },
+    {
+      "agent_seconds": 21.095,
+      "behavior": {
+        "assistant_messages": 3,
+        "calls_by_inner_tool": {
+          "apply_patch": 1,
+          "exec_command": 4
+        },
+        "calls_by_tool": {
+          "exec": 5
+        },
+        "environment_context_messages": 1,
+        "harness": "codex",
+        "note": "Tool names are this harness's own. Counts are not comparable across harnesses.",
+        "status": "known",
+        "tool_calls": 5,
+        "tool_calls_with_output": 5,
+        "turns": 1,
+        "wrapper_tool": [
+          "exec"
+        ]
+      },
+      "correctness": {
+        "functional_verdict": "success",
+        "qualified": true,
+        "state": "pass"
+      },
+      "cost": {
+        "basis": {
+          "captured_at": "2026-10-30",
+          "file": "openai-2026-10-30.json",
+          "kind": "api-list-price",
+          "meaning": "Published OpenAI API list price. A native Codex run on the OpenAI key is billed at these rates; a subscription route never is.",
+          "source": "OpenAI API pricing, standard tier, short context (<=272K input tokens), prices per 1M tokens",
+          "source_url": "https://developers.openai.com/api/docs/pricing",
+          "version": "openai-api-pricing-2026-10-30"
+        },
+        "components": {
+          "cache_read": 60114,
+          "cache_write": 13689,
+          "input": 18,
+          "output": 1197
+        },
+        "cost": 0.002912565,
+        "state": "known"
+      },
+      "egress": {
+        "effective": "open",
+        "enforced_by": "none",
+        "reason": "domainAllowList is not sent; the provider accepts it only on Tier 3",
+        "requested_hosts": [
+          "<host>"
+        ]
+      },
+      "errors": [],
+      "harness": "codex",
+      "id": "c2-cx-4",
+      "links": {
+        "patch": "bundle/attempts/c2-cx-4/candidate.patch",
+        "transcript": "bundle/attempts/c2-cx-4/transcript.json",
+        "transcript_md": "bundle/attempts/c2-cx-4/transcript.md",
+        "verifier": "bundle/attempts/c2-cx-4/verifier.json"
+      },
+      "model": "gpt-6-luna",
+      "profile": "codex \u00b7 gpt-6-luna \u00b7 openai-native",
+      "provider": "openai-native",
+      "qualified": true,
+      "usage": {
+        "cache_read": 60114,
+        "cache_write": 13689,
+        "convention": "codex-token-count-inclusive",
+        "coverage": "complete-session",
+        "gap": null,
+        "input_total": 73821,
+        "model": "gpt-6-luna",
+        "native_cost_claim": null,
+        "native_input": 73821,
+        "native_output": 1197,
+        "output_total": 1197,
+        "provider": "openai-native",
+        "reasoning": 598,
+        "source": "rollout.jsonl:event_msg/token_count",
+        "status": "available",
+        "turns": [
+          {
+            "cache_read": 60114,
+            "cache_write": 13689,
+            "coverage": "complete-session",
+            "input_total": 73821,
+            "native_input": 73821,
+            "native_output": 1197,
+            "ordinal": 1,
+            "output_total": 1197,
+            "reasoning": 598,
+            "source": "rollout.jsonl:event_msg/token_count"
+          }
+        ]
+      },
+      "verification_gap": null,
+      "verification_seconds": 2.357,
+      "wall_seconds": 235.55426603199885
+    },
+    {
+      "agent_seconds": 18.983,
+      "behavior": {
+        "assistant_messages": 2,
+        "calls_by_inner_tool": {
+          "apply_patch": 1,
+          "exec_command": 3
+        },
+        "calls_by_tool": {
+          "exec": 4
+        },
+        "environment_context_messages": 1,
+        "harness": "codex",
+        "note": "Tool names are this harness's own. Counts are not comparable across harnesses.",
+        "status": "known",
+        "tool_calls": 4,
+        "tool_calls_with_output": 4,
+        "turns": 1,
+        "wrapper_tool": [
+          "exec"
+        ]
+      },
+      "correctness": {
+        "functional_verdict": "success",
+        "qualified": true,
+        "state": "pass"
+      },
+      "cost": {
+        "basis": {
+          "captured_at": "2026-10-30",
+          "file": "openai-2026-10-30.json",
+          "kind": "api-list-price",
+          "meaning": "Published OpenAI API list price. A native Codex run on the OpenAI key is billed at these rates; a subscription route never is.",
+          "source": "OpenAI API pricing, standard tier, short context (<=272K input tokens), prices per 1M tokens",
+          "source_url": "https://developers.openai.com/api/docs/pricing",
+          "version": "openai-api-pricing-2026-10-30"
+        },
+        "components": {
+          "cache_read": 46899,
+          "cache_write": 13375,
+          "input": 15,
+          "output": 974
+        },
+        "cost": 0.002629365,
+        "state": "known"
+      },
+      "egress": {
+        "effective": "open",
+        "enforced_by": "none",
+        "reason": "domainAllowList is not sent; the provider accepts it only on Tier 3",
+        "requested_hosts": [
+          "<host>"
+        ]
+      },
+      "errors": [],
+      "harness": "codex",
+      "id": "c2-cx-7",
+      "links": {
+        "patch": "bundle/attempts/c2-cx-7/candidate.patch",
+        "transcript": "bundle/attempts/c2-cx-7/transcript.json",
+        "transcript_md": "bundle/attempts/c2-cx-7/transcript.md",
+        "verifier": "bundle/attempts/c2-cx-7/verifier.json"
+      },
+      "model": "gpt-6-luna",
+      "profile": "codex \u00b7 gpt-6-luna \u00b7 openai-native",
+      "provider": "openai-native",
+      "qualified": true,
+      "usage": {
+        "cache_read": 46899,
+        "cache_write": 13375,
+        "convention": "codex-token-count-inclusive",
+        "coverage": "complete-session",
+        "gap": null,
+        "input_total": 60289,
+        "model": "gpt-6-luna",
+        "native_cost_claim": null,
+        "native_input": 60289,
+        "native_output": 974,
+        "output_total": 974,
+        "provider": "openai-native",
+        "reasoning": 492,
+        "source": "rollout.jsonl:event_msg/token_count",
+        "status": "available",
+        "turns": [
+          {
+            "cache_read": 46899,
+            "cache_write": 13375,
+            "coverage": "complete-session",
+            "input_total": 60289,
+            "native_input": 60289,
+            "native_output": 974,
+            "ordinal": 1,
+            "output_total": 974,
+            "reasoning": 492,
+            "source": "rollout.jsonl:event_msg/token_count"
+          }
+        ]
+      },
+      "verification_gap": null,
+      "verification_seconds": 2.148,
+      "wall_seconds": 237.70086839300347
+    },
+    {
+      "agent_seconds": 21.579,
+      "behavior": {
+        "assistant_messages": 1,
+        "calls_by_tool": {
+          "glob": 3,
+          "grep": 1,
+          "patch": 1,
+          "read": 2,
+          "shell": 2
+        },
+        "environment_context_messages": 0,
+        "harness": "opencode",
+        "note": "Tool names are this harness's own. Counts are not comparable across harnesses.",
+        "status": "known",
+        "tool_calls": 9,
+        "tool_calls_with_output": 9,
+        "turns": 1
+      },
+      "correctness": {
+        "functional_verdict": "success",
+        "qualified": true,
+        "state": "pass"
+      },
+      "cost": {
+        "basis": {
+          "captured_at": "2026-10-29",
+          "file": "opencode-console-2026-10-29.json",
+          "kind": "list-price-equivalent",
+          "meaning": "OpenCode pay-as-you-go list price. A Go subscription does not bill these amounts; any cost computed from it is a list-price equivalent, not what was billed.",
+          "source": "OpenCode console, Models page (logged-in workspace; prices per 1M tokens)",
+          "source_url": "https://opencode.ai/console/models",
+          "version": "opencode-console-2026-10-29"
+        },
+        "components": {
+          "cache_read": 47045,
+          "cache_write": 7003,
+          "input": 30,
+          "output": 560
+        },
+        "cost": 0.00166384,
+        "state": "known"
+      },
+      "egress": {
+        "effective": "open",
+        "enforced_by": "none",
+        "reason": "domainAllowList is not sent; the provider accepts it only on Tier 3",
+        "requested_hosts": [
+          "<host>"
+        ]
+      },
+      "errors": [],
+      "harness": "opencode",
+      "id": "c2-oc-1",
+      "links": {
+        "patch": "bundle/attempts/c2-oc-1/candidate.patch",
+        "transcript": "bundle/attempts/c2-oc-1/transcript.json",
+        "transcript_md": "bundle/attempts/c2-oc-1/transcript.md",
+        "verifier": "bundle/attempts/c2-oc-1/verifier.json"
+      },
+      "model": "gpt-6-luna",
+      "profile": "opencode \u00b7 gpt-6-luna \u00b7 opencode-go",
+      "provider": "opencode-go",
+      "qualified": true,
+      "usage": {
+        "cache_read": 47045,
+        "cache_write": 7003,
+        "convention": "opencode-step-exclusive",
+        "coverage": "complete-session",
+        "gap": null,
+        "input_total": 54078,
+        "model": "gpt-6-luna",
+        "native_cost_claim": 0.0017035250000000002,
+        "native_input": 30,
+        "native_output": 410,
+        "output_total": 560,
+        "provider": "opencode-go",
+        "reasoning": 150,
+        "source": "opencode.db:session_message",
+        "status": "available",
+        "turns": [
+          {
+            "cache_read": 47045,
+            "cache_write": 7003,
+            "coverage": "complete-session",
+            "input_total": 54078,
+            "native_input": 30,
+            "native_output": 410,
+            "ordinal": 1,
+            "output_total": 560,
+            "reasoning": 150,
+            "source": "opencode.db:session_message"
+          }
+        ]
+      },
+      "verification_gap": null,
+      "verification_seconds": 2.273,
+      "wall_seconds": 148.86609885100188
+    },
+    {
+      "agent_seconds": 19.663,
+      "behavior": {
+        "assistant_messages": 1,
+        "calls_by_tool": {
+          "glob": 2,
+          "grep": 2,
+          "patch": 1,
+          "read": 2,
+          "shell": 2
+        },
+        "environment_context_messages": 0,
+        "harness": "opencode",
+        "note": "Tool names are this harness's own. Counts are not comparable across harnesses.",
+        "status": "known",
+        "tool_calls": 9,
+        "tool_calls_with_output": 9,
+        "turns": 1
+      },
+      "correctness": {
+        "functional_verdict": "success",
+        "qualified": true,
+        "state": "pass"
+      },
+      "cost": {
+        "basis": {
+          "captured_at": "2026-10-29",
+          "file": "opencode-console-2026-10-29.json",
+          "kind": "list-price-equivalent",
+          "meaning": "OpenCode pay-as-you-go list price. A Go subscription does not bill these amounts; any cost computed from it is a list-price equivalent, not what was billed.",
+          "source": "OpenCode console, Models page (logged-in workspace; prices per 1M tokens)",
+          "source_url": "https://opencode.ai/console/models",
+          "version": "opencode-console-2026-10-29"
+        },
+        "components": {
+          "cache_read": 35078,
+          "cache_write": 7956,
+          "input": 21,
+          "output": 841
+        },
+        "cost": 0.00180766,
+        "state": "known"
+      },
+      "egress": {
+        "effective": "open",
+        "enforced_by": "none",
+        "reason": "domainAllowList is not sent; the provider accepts it only on Tier 3",
+        "requested_hosts": [
+          "<host>"
+        ]
+      },
+      "errors": [],
+      "harness": "opencode",
+      "id": "c2-oc-2",
+      "links": {
+        "patch": "bundle/attempts/c2-oc-2/candidate.patch",
+        "transcript": "bundle/attempts/c2-oc-2/transcript.json",
+        "transcript_md": "bundle/attempts/c2-oc-2/transcript.md",
+        "verifier": "bundle/attempts/c2-oc-2/verifier.json"
+      },
+      "model": "gpt-6-luna",
+      "profile": "opencode \u00b7 gpt-6-luna \u00b7 opencode-go",
+      "provider": "opencode-go",
+      "qualified": true,
+      "usage": {
+        "cache_read": 35078,
+        "cache_write": 7956,
+        "convention": "opencode-step-exclusive",
+        "coverage": "complete-session",
+        "gap": null,
+        "input_total": 43055,
+        "model": "gpt-6-luna",
+        "native_cost_claim": 0.00184258,
+        "native_input": 21,
+        "native_output": 543,
+        "output_total": 841,
+        "provider": "opencode-go",
+        "reasoning": 298,
+        "source": "opencode.db:session_message",
+        "status": "available",
+        "turns": [
+          {
+            "cache_read": 35078,
+            "cache_write": 7956,
+            "coverage": "complete-session",
+            "input_total": 43055,
+            "native_input": 21,
+            "native_output": 543,
+            "ordinal": 1,
+            "output_total": 841,
+            "reasoning": 298,
+            "source": "opencode.db:session_message"
+          }
+        ]
+      },
+      "verification_gap": null,
+      "verification_seconds": 2.341,
+      "wall_seconds": 139.9855203019979
+    },
+    {
+      "agent_seconds": 21.211,
+      "behavior": {
+        "assistant_messages": 1,
+        "calls_by_tool": {
+          "glob": 3,
+          "grep": 3,
+          "patch": 1,
+          "read": 3,
+          "shell": 1
+        },
+        "environment_context_messages": 0,
+        "harness": "opencode",
+        "note": "Tool names are this harness's own. Counts are not comparable across harnesses.",
+        "status": "known",
+        "tool_calls": 11,
+        "tool_calls_with_output": 11,
+        "turns": 1
+      },
+      "correctness": {
+        "functional_verdict": "success",
+        "qualified": true,
+        "state": "pass"
+      },
+      "cost": {
+        "basis": {
+          "captured_at": "2026-10-29",
+          "file": "opencode-console-2026-10-29.json",
+          "kind": "list-price-equivalent",
+          "meaning": "OpenCode pay-as-you-go list price. A Go subscription does not bill these amounts; any cost computed from it is a list-price equivalent, not what was billed.",
+          "source": "OpenCode console, Models page (logged-in workspace; prices per 1M tokens)",
+          "source_url": "https://opencode.ai/console/models",
+          "version": "opencode-console-2026-10-29"
+        },
+        "components": {
+          "cache_read": 52600,
+          "cache_write": 9904,
+          "input": 30,
+          "output": 618
+        },
+        "cost": 0.00212552,
+        "state": "known"
+      },
+      "egress": {
+        "effective": "open",
+        "enforced_by": "none",
+        "reason": "domainAllowList is not sent; the provider accepts it only on Tier 3",
+        "requested_hosts": [
+          "<host>"
+        ]
+      },
+      "errors": [],
+      "harness": "opencode",
+      "id": "c2-oc-3",
+      "links": {
+        "patch": "bundle/attempts/c2-oc-3/candidate.patch",
+        "transcript": "bundle/attempts/c2-oc-3/transcript.json",
+        "transcript_md": "bundle/attempts/c2-oc-3/transcript.md",
+        "verifier": "bundle/attempts/c2-oc-3/verifier.json"
+      },
+      "model": "gpt-6-luna",
+      "profile": "opencode \u00b7 gpt-6-luna \u00b7 opencode-go",
+      "provider": "opencode-go",
+      "qualified": true,
+      "usage": {
+        "cache_read": 52600,
+        "cache_write": 9904,
+        "convention": "opencode-step-exclusive",
+        "coverage": "complete-session",
+        "gap": null,
+        "input_total": 62534,
+        "model": "gpt-6-luna",
+        "native_cost_claim": 0.0021587,
+        "native_input": 30,
+        "native_output": 470,
+        "output_total": 618,
+        "provider": "opencode-go",
+        "reasoning": 148,
+        "source": "opencode.db:session_message",
+        "status": "available",
+        "turns": [
+          {
+            "cache_read": 52600,
+            "cache_write": 9904,
+            "coverage": "complete-session",
+            "input_total": 62534,
+            "native_input": 30,
+            "native_output": 470,
+            "ordinal": 1,
+            "output_total": 618,
+            "reasoning": 148,
+            "source": "opencode.db:session_message"
+          }
+        ]
+      },
+      "verification_gap": null,
+      "verification_seconds": 2.303,
+      "wall_seconds": 140.99761850500363
+    },
+    {
+      "agent_seconds": 23.644,
+      "behavior": {
+        "assistant_messages": 1,
+        "calls_by_tool": {
+          "glob": 3,
+          "grep": 1,
+          "patch": 1,
+          "read": 2,
+          "shell": 3
+        },
+        "environment_context_messages": 0,
+        "harness": "opencode",
+        "note": "Tool names are this harness's own. Counts are not comparable across harnesses.",
+        "status": "known",
+        "tool_calls": 10,
+        "tool_calls_with_output": 10,
+        "turns": 1
+      },
+      "correctness": {
+        "functional_verdict": "success",
+        "qualified": true,
+        "state": "pass"
+      },
+      "cost": {
+        "basis": {
+          "captured_at": "2026-10-29",
+          "file": "opencode-console-2026-10-29.json",
+          "kind": "list-price-equivalent",
+          "meaning": "OpenCode pay-as-you-go list price. A Go subscription does not bill these amounts; any cost computed from it is a list-price equivalent, not what was billed.",
+          "source": "OpenCode console, Models page (logged-in workspace; prices per 1M tokens)",
+          "source_url": "https://opencode.ai/console/models",
+          "version": "opencode-console-2026-10-29"
+        },
+        "components": {
+          "cache_read": 55434,
+          "cache_write": 7539,
+          "input": 33,
+          "output": 690
+        },
+        "cost": 0.00188271,
+        "state": "known"
+      },
+      "egress": {
+        "effective": "open",
+        "enforced_by": "none",
+        "reason": "domainAllowList is not sent; the provider accepts it only on Tier 3",
+        "requested_hosts": [
+          "<host>"
+        ]
+      },
+      "errors": [],
+      "harness": "opencode",
+      "id": "c2-oc-4",
+      "links": {
+        "patch": "bundle/attempts/c2-oc-4/candidate.patch",
+        "transcript": "bundle/attempts/c2-oc-4/transcript.json",
+        "transcript_md": "bundle/attempts/c2-oc-4/transcript.md",
+        "verifier": "bundle/attempts/c2-oc-4/verifier.json"
+      },
+      "model": "gpt-6-luna",
+      "profile": "opencode \u00b7 gpt-6-luna \u00b7 opencode-go",
+      "provider": "opencode-go",
+      "qualified": true,
+      "usage": {
+        "cache_read": 55434,
+        "cache_write": 7539,
+        "convention": "opencode-step-exclusive",
+        "coverage": "complete-session",
+        "gap": null,
+        "input_total": 63006,
+        "model": "gpt-6-luna",
+        "native_cost_claim": 0.001919715,
+        "native_input": 33,
+        "native_output": 482,
+        "output_total": 690,
+        "provider": "opencode-go",
+        "reasoning": 208,
+        "source": "opencode.db:session_message",
+        "status": "available",
+        "turns": [
+          {
+            "cache_read": 55434,
+            "cache_write": 7539,
+            "coverage": "complete-session",
+            "input_total": 63006,
+            "native_input": 33,
+            "native_output": 482,
+            "ordinal": 1,
+            "output_total": 690,
+            "reasoning": 208,
+            "source": "opencode.db:session_message"
+          }
+        ]
+      },
+      "verification_gap": null,
+      "verification_seconds": 2.265,
+      "wall_seconds": 145.12048138799582
+    },
+    {
+      "agent_seconds": 20.445,
+      "behavior": {
+        "reason": "no native transcript was retained (The controller discarded the OpenCode native database after the native credential scan matched, before the A1 retention repair. No native transcript or usage survives for this attempt.)",
+        "status": "unknown"
+      },
+      "correctness": {
+        "functional_verdict": "success",
+        "qualified": false,
+        "state": "pass"
+      },
+      "cost": {
+        "cost": null,
+        "reason": "no observed usage",
+        "state": "gap"
+      },
+      "egress": {
+        "effective": "open",
+        "enforced_by": "none",
+        "reason": "domainAllowList is not sent; the provider accepts it only on Tier 3",
+        "requested_hosts": [
+          "<host>"
+        ]
+      },
+      "errors": [
+        {
+          "code": "native-unsafe",
+          "message": "native member matched a credential/pattern",
+          "phase": "execute"
+        },
+        {
+          "code": "native-evidence-incomplete",
+          "message": "scan-not-clean (unsafe-content)",
+          "phase": "execute"
+        },
+        {
+          "code": "native-evidence-incomplete",
+          "message": "scan-not-clean (fresh inspection)",
+          "phase": "execute"
+        },
+        {
+          "code": "retention-unacknowledged",
+          "message": "scan disposition unsafe is not clean",
+          "phase": "execute"
+        }
+      ],
+      "harness": "opencode",
+      "id": "c2-oc-5",
+      "links": {
+        "patch": "bundle/attempts/c2-oc-5/candidate.patch",
+        "transcript": "bundle/attempts/c2-oc-5/transcript.json",
+        "transcript_md": "bundle/attempts/c2-oc-5/transcript.md",
+        "verifier": "bundle/attempts/c2-oc-5/verifier.json"
+      },
+      "model": "gpt-6-luna",
+      "native_absence": "named absence: The controller discarded the OpenCode native database after the native credential scan matched, before the A1 retention repair. No native transcript or usage survives for this attempt.",
+      "profile": "opencode \u00b7 gpt-6-luna \u00b7 opencode-go",
+      "provider": "opencode-go",
+      "qualified": false,
+      "usage": {
+        "cache_read": null,
+        "cache_write": null,
+        "convention": null,
+        "coverage": "unavailable",
+        "gap": "The controller discarded the OpenCode native database after the native credential scan matched, before the A1 retention repair. No native transcript or usage survives for this attempt.",
+        "input_total": null,
+        "model": null,
+        "native_cost_claim": null,
+        "native_input": null,
+        "native_output": null,
+        "output_total": null,
+        "provider": null,
+        "reasoning": null,
+        "source": "not supplied",
+        "status": "unavailable",
+        "turns": []
+      },
+      "verification_gap": null,
+      "verification_seconds": 2.136,
+      "wall_seconds": 126.3173805539991
+    }
+  ],
+  "basis": {
+    "openai": {
+      "captured_at": "2026-10-30",
+      "file": "openai-2026-10-30.json",
+      "kind": "api-list-price",
+      "meaning": "Published OpenAI API list price. A native Codex run on the OpenAI key is billed at these rates; a subscription route never is.",
+      "source_url": "https://developers.openai.com/api/docs/pricing",
+      "version": "openai-api-pricing-2026-10-30"
+    },
+    "opencode": {
+      "captured_at": "2026-10-29",
+      "file": "opencode-console-2026-10-29.json",
+      "kind": "list-price-equivalent",
+      "meaning": "OpenCode pay-as-you-go list price. A Go subscription does not bill these amounts; any cost computed from it is a list-price equivalent, not what was billed.",
+      "source_url": "https://opencode.ai/console/models",
+      "version": "opencode-console-2026-10-29"
+    }
+  },
+  "excluded": [
+    {
+      "cause": "controller-quota-headroom",
+      "detail": "Rejected before the first model request: aggregate storage reservation exceeded the project quota. Not counted; the OpenCode fifth counted attempt is c2-oc-5 under the owner decision.",
+      "functional_verdict": null,
+      "harness": "opencode",
+      "id": "c2-oc-6",
+      "qualified": false,
+      "status": "rejected",
+      "usage_coverage": null,
+      "usage_gap": null,
+      "usage_status": null
+    },
+    {
+      "cause": "controller-quota-headroom",
+      "detail": "Rejected before the first model request: aggregate storage reservation exceeded the project quota. Replaced once by c2-cx-7.",
+      "functional_verdict": null,
+      "harness": "codex",
+      "id": "c2-cx-5",
+      "qualified": false,
+      "status": "rejected",
+      "usage_coverage": null,
+      "usage_gap": null,
+      "usage_status": null
+    },
+    {
+      "cause": "controller-quota-headroom",
+      "detail": "Rejected before the first model request: aggregate storage reservation exceeded the project quota. Replaced once by c2-cx-7.",
+      "functional_verdict": null,
+      "harness": "codex",
+      "id": "c2-cx-6",
+      "qualified": false,
+      "status": "rejected",
+      "usage_coverage": null,
+      "usage_gap": null,
+      "usage_status": null
+    }
+  ],
+  "notes": [
+    "Each file is a redacted derivative. provenance.json records the sha256 of the private original it came from.",
+    "Costs in the report are dated list-price equivalents, not bills."
+  ],
+  "profiles": [
+    {
+      "agent_seconds": 113.346,
+      "attempts": 5,
+      "behavior": {
+        "attempts_unknown": [],
+        "attempts_with_stats": 5,
+        "calls_by_inner_tool": {
+          "apply_patch": 5,
+          "exec_command": 22
+        },
+        "calls_by_tool": {
+          "exec": 27
+        },
+        "partial": false,
+        "tool_calls": 27,
+        "turns": 5
+      },
+      "cost": {
+        "cost": 0.01464098,
+        "state": "known"
+      },
+      "fail": 0,
+      "incomplete": 0,
+      "missing": {
+        "agent_seconds": 0,
+        "cache_read": 0,
+        "cache_write": 0,
+        "cost": 0,
+        "input_total": 0,
+        "output_total": 0,
+        "reasoning": 0,
+        "usage": 0,
+        "verification_seconds": 0
+      },
+      "partial": false,
+      "pass": 5,
+      "profile": "codex \u00b7 gpt-6-luna \u00b7 openai-native",
+      "usage": {
+        "cache_read": 326038,
+        "cache_write": 68844,
+        "input_total": 394978,
+        "output_total": 5531,
+        "reasoning": 2601
+      },
+      "verification_seconds": 10.818
+    },
+    {
+      "agent_seconds": 106.542,
+      "attempts": 5,
+      "behavior": {
+        "attempts_unknown": [
+          "c2-oc-5"
+        ],
+        "attempts_with_stats": 4,
+        "calls_by_tool": {
+          "glob": 11,
+          "grep": 7,
+          "patch": 4,
+          "read": 9,
+          "shell": 8
+        },
+        "partial": true,
+        "tool_calls": 39,
+        "turns": 4
+      },
+      "cost": {
+        "cost": null,
+        "reason": "at least one attempt has no known cost",
+        "state": "gap"
+      },
+      "fail": 0,
+      "incomplete": 0,
+      "missing": {
+        "agent_seconds": 0,
+        "cache_read": 1,
+        "cache_write": 1,
+        "cost": 1,
+        "input_total": 1,
+        "output_total": 1,
+        "reasoning": 1,
+        "usage": 1,
+        "verification_seconds": 0
+      },
+      "partial": true,
+      "pass": 5,
+      "profile": "opencode \u00b7 gpt-6-luna \u00b7 opencode-go",
+      "usage": {
+        "cache_read": 190157,
+        "cache_write": 32402,
+        "input_total": 222673,
+        "output_total": 2709,
+        "reasoning": 804
+      },
+      "verification_seconds": 11.318
+    }
+  ],
+  "run_in_error": [
+    {
+      "cause": "run-in-error",
+      "detail": "Run in error after the coordinator found the D4 inclusion defect. It is not counted; the OpenCode fifth counted attempt is c2-oc-5.",
+      "functional_verdict": "success",
+      "harness": "opencode",
+      "id": "c2-oc-7",
+      "qualified": true,
+      "status": "completed",
+      "usage_coverage": "complete-session",
+      "usage_gap": null,
+      "usage_status": "available"
+    }
+  ],
+  "schema": "context-eval-usage-report/v1",
+  "task_tree": {
+    "base_revision": "252090c7c707166cf4fcfcdc73eb4376b7bbc4b7",
+    "contains": "minimal runtime tree: src/, tests/, pyproject.toml, LICENSE, README.rst, CHANGELOG.rst; docs/examples omitted because they are not needed to reproduce the bug or run the visible tests",
+    "evidence": "The prepared-task record and the #57 validation record state that every campaign request carried this tree's 38 task files. The per-attempt envelopes do not carry the tree digest, so the tie from attempt to tree is that campaign record, not a per-attempt hash.",
+    "files": 38,
+    "not_used": {
+      "files": 106,
+      "note": "Prepared and checked, not used by any published attempt.",
+      "task_manifest_sha256": "0784c6072d84f5bceb2d536316197320f447f0cc563fab7b07e25614b6fa0986",
+      "variant": "full source tree"
+    },
+    "task_manifest_sha256": "ef6c5b028fff923ca42d070072305d58aa9d326995b24becae34775d2f6b9fdf",
+    "tree_sha256": "3d869ef8675638a1288d10f98000b478904229d152638ceab8427be205b60ac1",
+    "variant": "minimal runtime tree"
+  },
+  "transcripts": {
+    "named_absence": 1,
+    "named_absence_attempts": [
+      "c2-oc-5"
+    ],
+    "real": 9,
+    "summary": "9 real transcripts + 1 named absence (c2-oc-5)"
+  }
+}

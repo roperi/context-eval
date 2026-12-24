@@ -1,0 +1,10 @@
+identity: __TASK_ID__
+version: "1"
+contract: {major: 1, minor: 0}
+capabilities: [sealed-pytest]
+fixtures: {fixture: fixture.json}
+tasks: {task: task.json}
+extension:
+  command: [python3, pack_extension.py]
+  operations: [verify]
+  deadline_seconds: 30

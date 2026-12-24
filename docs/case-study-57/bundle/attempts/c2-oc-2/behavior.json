@@ -1,0 +1,17 @@
+{
+  "assistant_messages": 1,
+  "calls_by_tool": {
+    "glob": 2,
+    "grep": 2,
+    "patch": 1,
+    "read": 2,
+    "shell": 2
+  },
+  "environment_context_messages": 0,
+  "harness": "opencode",
+  "note": "Tool names are this harness's own. Counts are not comparable across harnesses.",
+  "status": "known",
+  "tool_calls": 9,
+  "tool_calls_with_output": 9,
+  "turns": 1
+}

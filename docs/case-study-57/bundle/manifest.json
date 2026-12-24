@@ -1,0 +1,186 @@
+{
+  "attempts": [
+    {
+      "behavior": "attempts/c2-cx-1/behavior.json",
+      "envelope": "attempts/c2-cx-1/envelope.json",
+      "id": "c2-cx-1",
+      "patch": "attempts/c2-cx-1/candidate.patch",
+      "transcript": "attempts/c2-cx-1/transcript.json",
+      "transcript_md": "attempts/c2-cx-1/transcript.md",
+      "usage_extract": "attempts/c2-cx-1/usage.json",
+      "verifier": "attempts/c2-cx-1/verifier.json"
+    },
+    {
+      "behavior": "attempts/c2-cx-2/behavior.json",
+      "envelope": "attempts/c2-cx-2/envelope.json",
+      "id": "c2-cx-2",
+      "patch": "attempts/c2-cx-2/candidate.patch",
+      "transcript": "attempts/c2-cx-2/transcript.json",
+      "transcript_md": "attempts/c2-cx-2/transcript.md",
+      "usage_extract": "attempts/c2-cx-2/usage.json",
+      "verifier": "attempts/c2-cx-2/verifier.json"
+    },
+    {
+      "behavior": "attempts/c2-cx-3/behavior.json",
+      "envelope": "attempts/c2-cx-3/envelope.json",
+      "id": "c2-cx-3",
+      "patch": "attempts/c2-cx-3/candidate.patch",
+      "transcript": "attempts/c2-cx-3/transcript.json",
+      "transcript_md": "attempts/c2-cx-3/transcript.md",
+      "usage_extract": "attempts/c2-cx-3/usage.json",
+      "verifier": "attempts/c2-cx-3/verifier.json"
+    },
+    {
+      "behavior": "attempts/c2-cx-4/behavior.json",
+      "envelope": "attempts/c2-cx-4/envelope.json",
+      "id": "c2-cx-4",
+      "patch": "attempts/c2-cx-4/candidate.patch",
+      "transcript": "attempts/c2-cx-4/transcript.json",
+      "transcript_md": "attempts/c2-cx-4/transcript.md",
+      "usage_extract": "attempts/c2-cx-4/usage.json",
+      "verifier": "attempts/c2-cx-4/verifier.json"
+    },
+    {
+      "behavior": "attempts/c2-cx-7/behavior.json",
+      "envelope": "attempts/c2-cx-7/envelope.json",
+      "id": "c2-cx-7",
+      "patch": "attempts/c2-cx-7/candidate.patch",
+      "transcript": "attempts/c2-cx-7/transcript.json",
+      "transcript_md": "attempts/c2-cx-7/transcript.md",
+      "usage_extract": "attempts/c2-cx-7/usage.json",
+      "verifier": "attempts/c2-cx-7/verifier.json"
+    },
+    {
+      "behavior": "attempts/c2-oc-1/behavior.json",
+      "envelope": "attempts/c2-oc-1/envelope.json",
+      "id": "c2-oc-1",
+      "patch": "attempts/c2-oc-1/candidate.patch",
+      "transcript": "attempts/c2-oc-1/transcript.json",
+      "transcript_md": "attempts/c2-oc-1/transcript.md",
+      "usage_extract": "attempts/c2-oc-1/usage.json",
+      "verifier": "attempts/c2-oc-1/verifier.json"
+    },
+    {
+      "behavior": "attempts/c2-oc-2/behavior.json",
+      "envelope": "attempts/c2-oc-2/envelope.json",
+      "id": "c2-oc-2",
+      "patch": "attempts/c2-oc-2/candidate.patch",
+      "transcript": "attempts/c2-oc-2/transcript.json",
+      "transcript_md": "attempts/c2-oc-2/transcript.md",
+      "usage_extract": "attempts/c2-oc-2/usage.json",
+      "verifier": "attempts/c2-oc-2/verifier.json"
+    },
+    {
+      "behavior": "attempts/c2-oc-3/behavior.json",
+      "envelope": "attempts/c2-oc-3/envelope.json",
+      "id": "c2-oc-3",
+      "patch": "attempts/c2-oc-3/candidate.patch",
+      "transcript": "attempts/c2-oc-3/transcript.json",
+      "transcript_md": "attempts/c2-oc-3/transcript.md",
+      "usage_extract": "attempts/c2-oc-3/usage.json",
+      "verifier": "attempts/c2-oc-3/verifier.json"
+    },
+    {
+      "behavior": "attempts/c2-oc-4/behavior.json",
+      "envelope": "attempts/c2-oc-4/envelope.json",
+      "id": "c2-oc-4",
+      "patch": "attempts/c2-oc-4/candidate.patch",
+      "transcript": "attempts/c2-oc-4/transcript.json",
+      "transcript_md": "attempts/c2-oc-4/transcript.md",
+      "usage_extract": "attempts/c2-oc-4/usage.json",
+      "verifier": "attempts/c2-oc-4/verifier.json"
+    },
+    {
+      "behavior": "attempts/c2-oc-5/behavior.json",
+      "envelope": "attempts/c2-oc-5/envelope.json",
+      "id": "c2-oc-5",
+      "native_absence": "named absence: The controller discarded the OpenCode native database after the native credential scan matched, before the A1 retention repair. No native transcript or usage survives for this attempt.",
+      "patch": "attempts/c2-oc-5/candidate.patch",
+      "transcript": "attempts/c2-oc-5/transcript.json",
+      "transcript_md": "attempts/c2-oc-5/transcript.md",
+      "usage_extract": "attempts/c2-oc-5/usage.json",
+      "verifier": "attempts/c2-oc-5/verifier.json"
+    }
+  ],
+  "campaign": "campaign-counted",
+  "excluded": [
+    {
+      "cause": "controller-quota-headroom",
+      "detail": "Rejected before the first model request: aggregate storage reservation exceeded the project quota. Not counted; the OpenCode fifth counted attempt is c2-oc-5 under the owner decision.",
+      "functional_verdict": null,
+      "harness": "opencode",
+      "id": "c2-oc-6",
+      "qualified": false,
+      "status": "rejected",
+      "usage_coverage": null,
+      "usage_gap": null,
+      "usage_status": null
+    },
+    {
+      "cause": "controller-quota-headroom",
+      "detail": "Rejected before the first model request: aggregate storage reservation exceeded the project quota. Replaced once by c2-cx-7.",
+      "functional_verdict": null,
+      "harness": "codex",
+      "id": "c2-cx-5",
+      "qualified": false,
+      "status": "rejected",
+      "usage_coverage": null,
+      "usage_gap": null,
+      "usage_status": null
+    },
+    {
+      "cause": "controller-quota-headroom",
+      "detail": "Rejected before the first model request: aggregate storage reservation exceeded the project quota. Replaced once by c2-cx-7.",
+      "functional_verdict": null,
+      "harness": "codex",
+      "id": "c2-cx-6",
+      "qualified": false,
+      "status": "rejected",
+      "usage_coverage": null,
+      "usage_gap": null,
+      "usage_status": null
+    }
+  ],
+  "notes": [
+    "Each file is a redacted derivative. provenance.json records the sha256 of the private original it came from.",
+    "Costs in the report are dated list-price equivalents, not bills."
+  ],
+  "run_in_error": [
+    {
+      "cause": "run-in-error",
+      "detail": "Run in error after the coordinator found the D4 inclusion defect. It is not counted; the OpenCode fifth counted attempt is c2-oc-5.",
+      "functional_verdict": "success",
+      "harness": "opencode",
+      "id": "c2-oc-7",
+      "qualified": true,
+      "status": "completed",
+      "usage_coverage": "complete-session",
+      "usage_gap": null,
+      "usage_status": "available"
+    }
+  ],
+  "schema": "context-eval-case-study-bundle/v1",
+  "task_tree": {
+    "base_revision": "252090c7c707166cf4fcfcdc73eb4376b7bbc4b7",
+    "contains": "minimal runtime tree: src/, tests/, pyproject.toml, LICENSE, README.rst, CHANGELOG.rst; docs/examples omitted because they are not needed to reproduce the bug or run the visible tests",
+    "evidence": "The prepared-task record and the #57 validation record state that every campaign request carried this tree's 38 task files. The per-attempt envelopes do not carry the tree digest, so the tie from attempt to tree is that campaign record, not a per-attempt hash.",
+    "files": 38,
+    "not_used": {
+      "files": 106,
+      "note": "Prepared and checked, not used by any published attempt.",
+      "task_manifest_sha256": "0784c6072d84f5bceb2d536316197320f447f0cc563fab7b07e25614b6fa0986",
+      "variant": "full source tree"
+    },
+    "task_manifest_sha256": "ef6c5b028fff923ca42d070072305d58aa9d326995b24becae34775d2f6b9fdf",
+    "tree_sha256": "3d869ef8675638a1288d10f98000b478904229d152638ceab8427be205b60ac1",
+    "variant": "minimal runtime tree"
+  },
+  "transcripts": {
+    "named_absence": 1,
+    "named_absence_attempts": [
+      "c2-oc-5"
+    ],
+    "real": 9,
+    "summary": "9 real transcripts + 1 named absence (c2-oc-5)"
+  }
+}

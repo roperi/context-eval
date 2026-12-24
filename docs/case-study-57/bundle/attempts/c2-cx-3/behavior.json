@@ -1,0 +1,20 @@
+{
+  "assistant_messages": 3,
+  "calls_by_inner_tool": {
+    "apply_patch": 1,
+    "exec_command": 5
+  },
+  "calls_by_tool": {
+    "exec": 6
+  },
+  "environment_context_messages": 1,
+  "harness": "codex",
+  "note": "Tool names are this harness's own. Counts are not comparable across harnesses.",
+  "status": "known",
+  "tool_calls": 6,
+  "tool_calls_with_output": 6,
+  "turns": 1,
+  "wrapper_tool": [
+    "exec"
+  ]
+}

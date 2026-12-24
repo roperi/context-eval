@@ -1,0 +1,13 @@
+{
+  "errors": [],
+  "functional_verdict": "success",
+  "network_isolation": {
+    "enforced_by": "bwrap --unshare-net",
+    "error": "OSError: [Errno 101] Network is unreachable",
+    "label": "network blocked as expected (probe inside `bwrap --unshare-net`)",
+    "result": "blocked",
+    "source": "in-namespace-probe",
+    "target": "<ip>:443"
+  },
+  "qualified": true
+}

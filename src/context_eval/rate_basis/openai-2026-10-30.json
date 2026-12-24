@@ -1,0 +1,29 @@
+{
+  "schema": "context-eval-rate-basis-v1",
+  "provider": "openai",
+  "version": "openai-api-pricing-2026-10-30",
+  "source": "OpenAI API pricing, standard tier, short context (<=272K input tokens), prices per 1M tokens",
+  "source_url": "https://developers.openai.com/api/docs/pricing",
+  "captured_at": "2026-10-30",
+  "captured_by": "implementer session via documented pricing page",
+  "currency": "USD",
+  "unit": "per_1M_tokens",
+  "kind": "api-list-price",
+  "meaning": "Published OpenAI API list price. A native Codex run on the OpenAI key is billed at these rates; a subscription route never is.",
+  "columns": [
+    "input",
+    "output",
+    "cache_read",
+    "cache_write"
+  ],
+  "cache_write_retention": "30m",
+  "applicability_note": "Codex reports cache_write_input_tokens without a retention label; the 30m write column is used and the choice is recorded here.",
+  "models": {
+    "gpt-6-luna": {
+      "input": 0.1,
+      "output": 0.5,
+      "cache_read": 0.01,
+      "cache_write": 0.125
+    }
+  }
+}
